@@ -1,0 +1,32 @@
+{
+  "weapon":{
+    "wing shooter 9mm":{
+      "capacity":18,
+      "power":{
+        "min":100,
+        "max":155
+      }
+    },
+    "matilda":{
+      "capacity":24,
+      "power":{
+        "min":100,
+        "max":165
+      }
+    },
+    "sg09-r":{
+      "capacity":18,
+      "power":{
+        "min":100,
+        "max":165
+      }
+    },
+    "requiem":{
+      "capacity":5,
+      "power":{
+        "min":500,
+        "max":750
+      }
+    }
+  }
+}
